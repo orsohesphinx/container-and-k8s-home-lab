@@ -31,7 +31,11 @@ Hands-on lab environment exploring container runtimes (**Docker** and **Podman**
 * Exposed the deployment locally via `kubectl port-forward deploy/webapp 8080:80` and verified HTTP response with `curl`.
 
 ## Validation & Proof of Work
-<!-- Replace with your actual terminal output or screenshots in images/ -->
+**Custom Docker Image Build (nginx:version1):**
+<img width="1502" height="454" alt="Screenshot 2026-12-11 150754" src="https://github.com/user-attachments/assets/b942011a-01f8-4f9d-abad-012e42aa614b" />
+**Podman Container Execution (hello-world):**
+<img width="1340" height="731" alt="Screenshot 2026-12-11 151706" src="https://github.com/user-attachments/assets/416b4e76-fd2b-4537-ba9f-ef29af6c93c7" />
+
 ```text
 $ kubectl get deployments
 NAME     READY   UP-TO-DATE   AVAILABLE   AGE
